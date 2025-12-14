@@ -1,0 +1,163 @@
+[
+  {
+    "id": "role_system_owner",
+    "name": "System Owner",
+    "description": "Platform Root User. Has access to everything.",
+    "isSystem": true,
+    "inherits": [],
+    "permissions": ["*"]
+  },
+  {
+    "id": "role_system_auditor",
+    "name": "System Auditor",
+    "description": "Read-only access to all system logs.",
+    "isSystem": false,
+    "inherits": [],
+    "permissions": [
+      "system:error_log",
+      "system:login_log",
+      "system:publish_log",
+      "system:audit_log"
+    ]
+  },
+  {
+    "id": "role_auditor",
+    "name": "Auditor",
+    "description": "Can view all data and logs for auditing purposes. Read-only.",
+    "isSystem": false,
+    "inherits": ["role_viewer"],
+    "permissions": [
+      "tenant:read",
+      "member:list",
+      "content:read",
+      "billing:view",
+      "theme:read",
+      "system:audit_log"
+    ]
+  },
+  {
+    "id": "role_tenant_owner",
+    "name": "Tenant Owner",
+    "description": "Full control over a specific tenant including themes.",
+    "isSystem": false,
+    "isOwnerRole": true,
+    "inherits": ["role_tenant_admin"],
+    "permissions": [
+      "tenant:delete",
+      "tenant:transfer",
+      "billing:manage",
+      "theme:create",
+      "theme:read",
+      "theme:read_shared",
+      "theme:list",
+      "theme:list_shared",
+      "theme:update",
+      "theme:update_shared",
+      "theme:delete",
+      "theme:publish",
+      "theme:share",
+      "theme:transfer"
+    ]
+  },
+  {
+    "id": "role_tenant_admin",
+    "name": "Tenant Administrator",
+    "description": "Can manage tenant settings, staff, and themes within their tenant.",
+    "isSystem": false,
+    "inherits": ["role_member_manager", "role_editor"],
+    "permissions": [
+      "tenant:update",
+      "theme:create",
+      "theme:read",
+      "theme:read_shared",
+      "theme:list",
+      "theme:list_shared",
+      "theme:update",
+      "theme:update_shared",
+      "theme:publish",
+      "theme:share"
+    ]
+  },
+  {
+    "id": "role_tenant_auditor",
+    "name": "Tenant Auditor",
+    "description": "Read-only access to tenant logs.",
+    "isSystem": false,
+    "inherits": [],
+    "permissions": [
+      "tenant:error_log",
+      "tenant:login_log",
+      "tenant:publish_log",
+      "tenant:audit_log",
+      "tenant:usage_log"
+    ]
+  },
+  {
+    "id": "role_member_manager",
+    "name": "Staff Manager",
+    "description": "Can invite and remove team members and manage their roles.",
+    "isSystem": false,
+    "inherits": ["role_viewer"],
+    "permissions": [
+      "member:invite",
+      "member:list",
+      "member:update_role",
+      "member:remove",
+      "theme:read",
+      "theme:read_shared",
+      "theme:list",
+      "theme:list_shared"
+    ]
+  },
+  {
+    "id": "role_editor",
+    "name": "Content Editor",
+    "description": "Can create and publish content/products.",
+    "isSystem": false,
+    "inherits": ["role_viewer"],
+    "permissions": [
+      "content:create",
+      "content:update",
+      "content:delete",
+      "content:publish",
+      "theme:create",
+      "theme:list",
+      "theme:list_shared",
+      "theme:read",
+      "theme:read_shared",
+      "theme:update",
+      "theme:update_shared",
+      "theme:delete",
+      "theme:publish",
+      "theme:share",
+      "theme:transfer"
+    ]
+  },
+  {
+    "id": "role_viewer",
+    "name": "Viewer",
+    "description": "Read-only access to internal data.",
+    "isSystem": false,
+    "inherits": [],
+    "permissions": [
+      "tenant:read",
+      "content:read",
+      "member:list",
+      "theme:list",
+      "theme:list_shared",
+      "theme:read",
+      "theme:read_shared"
+    ]
+  },
+  {
+    "id": "role_guest",
+    "name": "Guest",
+    "description": "Limited public access, mostly read-only.",
+    "isSystem": false,
+    "inherits": [],
+    "permissions": [
+      "theme:read",
+      "theme:list"
+    ]
+  }
+]

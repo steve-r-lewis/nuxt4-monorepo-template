@@ -1,0 +1,136 @@
+[
+  {
+    "id": "dJKnu457dh387dgasdjgysaH",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "authorId": "5f47a3b1d91a6c2588d4e9f1",
+    "name": "Default Theme",
+    "currentVersion": "1.2.0"
+    "description": "Default fallback theme as a direct copy of the theme-default.css providing a 'Fresh' (Muted Green & Dusty Lavender) theme.",
+    "accessState": "public",
+    "publishState": "published",
+    "publishedAt": "2025-12-07T02:10:48.609Z"
+	"revisionHistory": [],
+	"sharedWithUser": [
+      {
+        "userId": "5f47a3b1d91a6c2588d4e9f1",
+        "permissions": [
+		  "theme:read",
+		  "theme:update",
+		  "theme:delete",
+		  "theme:select"
+		]
+      }
+    ],
+    "sharedWithTenant": [
+      {
+        "tenantId": "5f47a3b1d91a6c2588d4e9f1",
+        "permissions": [
+		  "theme:read",
+		  "theme:update",
+		  "theme:delete",
+		  "theme:select"
+		]
+      }
+    ]
+  },
+  {
+    "id": "1b9a6c4e83f027d5a2e8b1c6",
+    "name": "Winter",
+    "currentVersion": "1.1.0",
+    "description": "The Winter theme, converted from theme-default.css.",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "authorId": "5f47a3b1d91a6c2588d4e9f1",
+    "readOnly": "true",
+    "accessState": "public",
+    "publishState": "published",
+    "publishedAt": "2025-12-07T02:10:48.609Z"
+    "versionHistory": [
+      {
+        "version": "1.0.0",
+        "versionDate": "2025-10-18T01:00:00.000Z",
+        "versionNote": "Created the first version of this theme.",
+        "editorId": "5f47a3b1d91a6c2588d4e9f1"
+      },
+      {
+        "version": "1.1.0",
+        "versionDate": "2025-11-12T01:00:00.000Z",
+        "versionNote": "Some update to this theme.",
+        "editorId": "5f47a3b1d91a6c2588d4e9f1"
+      }
+    ],
+    "sharedWithUser": [
+      {
+        "userID": "5f47a3b1d91a6c2588d4e9f1",
+        "userPermission": [
+          "theme:read",
+          "theme:update",
+          "theme:delete",
+          "theme:select"
+        ]
+      }
+    ],
+    "sharedWithTenant": [
+      {
+        "tenantID": "5f47a3b1d91a6c2588d4e9f1",
+        "tenantPermission": [
+          "theme:create",
+          "theme:read",
+          "theme:update",
+          "theme:delete",
+          "theme:select"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d45e2b81f396a74c82d0e17f",
+    "name": "Spring",
+    "currentVersion": "1.1.0"
+    "description": "The Spring theme, converted from theme-default.css.",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "authorId": "5f47a3b1d91a6c2588d4e9f1",
+    "accessState": "public",
+    "publishState": "published",
+    "publishedAt": "2025-12-07T02:10:48.609Z"
+    "sharedWithUser": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ],
+    "sharedWithTenant": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ]
+  },
+  {
+    "id": "a3c8f1e459b8726d4e1c0a5b",
+    "name": "Summer",
+    "currentVersion": "1.1.0"
+    "description": "The Summer 'theme, converted from theme-default.css.",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "authorId": "5f47a3b1d91a6c2588d4e9f1",
+    "accessState": "public",
+    "publishState": "published",
+    "publishedAt": "2025-12-07T02:10:48.609Z"
+    "sharedWithUser": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ],
+    "sharedWithTenant": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ],
+  },
+  {
+    "id": "7f2d8a1b5e39c064d8f2a4e7",
+    "name": "Autumn",
+    "description": "The Autumn theme, converted from theme-default.css.",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "authorId": "5f47a3b1d91a6c2588d4e9f1",
+    "accessState": "public",
+    "publishState": "published",
+    "publishedAt": "2025-12-07T02:10:48.609Z"
+    "sharedWithUser": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ],
+    "sharedWithTenant": [
+      "5f47a3b1d91a6c2588d4e9f1"
+    ],
+    "currentVersion": "1.1.0"
+  }
+]

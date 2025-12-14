@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5f47a3b1d91a6c2588d4e9f1",
+    "type": "personal",
+    "name": "System Owner Personal Scope",
+    "slug": "system-owner-personal",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "8a1b2c3d4e5f678901234567",
+    "type": "personal",
+    "name": "Secure Admin Personal Scope",
+    "slug": "secure-admin-personal",
+    "ownerId": "8a1b2c3d4e5f678901234567",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "c0d1e2f3a4b5c6d7e8f9a0b1",
+    "type": "personal",
+    "name": "General Admin Personal Scope",
+    "slug": "general-admin-personal",
+    "ownerId": "c0d1e2f3a4b5c6d7e8f9a0b1",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-01-02T00:00:00Z"
+  },
+  {
+    "id": "044dedcfffefa5956a0c5226",
+    "type": "personal",
+    "name": "Steve Lewis Personal Scope",
+    "slug": "steve-lewis-personal",
+    "ownerId": "044dedcfffefa5956a0c5226",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-11-27T00:21:49.609Z"
+  },
+  {
+    "id": "9876543210fedcba98765432",
+    "type": "personal",
+    "name": "New Member Personal Scope",
+    "slug": "new-member-personal",
+    "ownerId": "9876543210fedcba98765432",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-01-04T00:00:00Z"
+  },
+  {
+    "id": "c93bc49a26766d9b59bc2e65",
+    "type": "personal",
+    "name": "Standard User Personal Scope",
+    "slug": "standard-user-personal",
+    "ownerId": "c93bc49a26766d9b59bc2e65",
+    "parentId": null,
+    "status": "active",
+    "createdAt": "2025-01-03T00:00:00Z"
+  },
+  {
+    "id": "100000000000000000000000",
+    "type": "organisation",
+    "name": "Westray Sailing Association",
+    "slug": "wsa",
+    "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+    "parentId": "5f47a3b1d91a6c2588d4e9f1",
+    "status": "active",
+    "createdAt": "2025-01-02T00:00:00Z"
+  },
+  {
+    "id": "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "type": "company",
+    "name": "Beta Inc",
+    "slug": "beta-inc",
+    "ownerId": "9876543210fedcba98765432",
+    "parentId": "9876543210fedcba98765432",
+    "status": "active",
+    "createdAt": "2025-01-02T00:00:00Z"
+  },
+  {
+    "id": "bbbbbbbbbbbbbbbbbbbbbbbb",
+    "type": "shop",
+    "name": "Acme Corp Shop",
+    "slug": "acme-shop",
+    "ownerId": "9876543210fedcba98765432",
+    "parentId": "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "active",
+    "createdAt": "2025-01-02T00:00:00Z"
+  }
+]

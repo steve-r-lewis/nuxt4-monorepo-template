@@ -1,0 +1,733 @@
+{
+  "metadataEntity": {
+    "description": "Data schema represented in JSON format to provide structure mock data for the userAccount records set.  N.B. metadataEntity and metadataContent are ommited from the production data for this data domain.",
+    "developmentTargetFile": "~/server-data/postgresql/identity/userAccounts.json",
+    "productionPlatform": "PostgreSQL",
+    "schemaVersion": "2.0.0",
+    "createdAt": "2025-12-14T12:00:00Z",
+	"revisionHistory": [
+      {
+        "schemaVersion": "2.0.0",
+        "updatedAt": "2025-12-14T12:00:00Z",
+        "revisionNote": "Updated to optimise for production and to ensure compliant security."
+	  },
+      {
+        "schemaVersion": "1.0.0",
+        "updatedAt": "2025-12-10T12:00:00Z",
+        "revisionNote": "Created the initial user records structure."
+	  }
+	]
+  },
+  "metadataContent": {
+    "dataDomain": "userAccount",
+    "recordCount": 0,
+    "notes": "Strict Security Data. Never expose 'records' directly to client without transformation."
+  },
+  "records": [
+  {
+    "id": "5f47a3b1d91a6c2588d4e9f1",
+    "userName": "SuperUser001",
+    "userNameHistory": [
+      {
+        "userName": "Admin001",
+        "archivedAt": "2025-01-02T00:00:00Z"
+      }
+    ],
+    "email": "superuser@holistic.clinic",
+    "emailHistory": [
+      {
+        "email": "flyingweslhmansrl@gmail.com",
+        "type": "primary",
+        "archivedAt": "2025-01-01T00:00:00Z"
+      },
+      {
+        "email": "admin@holistic.clinic",
+        "type": "recovery",
+        "archivedAt": "2025-01-05T00:00:00Z"
+      }
+    ],
+    "phoneNumber": "+447700900000",
+    "phoneNumberHistory": [
+      {
+        "phoneNumber": "+447700999999",
+        "type": "primary",
+        "archivedAt": "2025-01-03T00:00:00Z"
+      }
+    ],
+    "recoveryEmail": "superuser@holistic.clinic",
+    "recoveryPhoneNumber": "+447700900001",
+    "federatedIdentities": [
+      {
+        "provider": "google",
+        "providerId": "100000000000000000000",
+        "email": "superuser@holistic.clinic",
+        "linkedAt": "2025-01-01T00:00:00Z"
+      },
+      {
+        "provider": "github",
+        "providerId": "9999999",
+        "email": "superuser@github.com",
+        "linkedAt": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [
+      {
+        "passwordHash": "old_hash_placeholder",
+        "archivedAt": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "compliance": {
+      "ageVerification": {
+        "status": "verified",
+        "verifiedAt": "2025-01-01T00:00:00Z",
+        "method": "government_id",
+        "provider": "yoti",
+        "assuranceLevel": "high",
+        "minAgeMet": 18
+      },
+      "kyc": {
+        "status": "verified",
+        "reviewedBy": "system",
+        "reviewedAt": "2025-01-01T00:00:00Z"
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": true,
+        "issuer": "Holistic Clinic",
+        "digits": 6,
+        "enrolledAt": "2025-01-01T00:00:00Z",
+        "secret": "JBSWY3DPEHPK3PXP"
+      },
+      "backupCodes": {
+        "enabled": true,
+        "remainingCodes": 8,
+        "generatedAt": "2025-01-01T00:00:00Z",
+        "codes": [
+          "$argon2id$v=19$m=65536,t=3,p=4$salt$hash_code_1",
+          "$argon2id$v=19$m=65536,t=3,p=4$salt$hash_code_2"
+        ]
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": true,
+          "address": "superuser@holistic.clinic",
+          "isVerified": true,
+          "enrolledAt": "2025-01-01T00:00:00Z"
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": false,
+        "keyNames": [],
+        "enrolledAt": null
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": true,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": "2025-01-01T00:00:00Z",
+      "lastLoginAt": "2025-01-05T00:00:00Z",
+      "lastPasswordChangeAt": "2025-01-01T00:00:00Z"
+    },
+    "status": "active",
+    "createdAt": "2025-01-01T00:00:00Z",
+    "lastModifiedAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "8a1b2c3d4e5f678901234567",
+    "userName": "multiFactor",
+    "userNameHistory": [],
+    "email": "2fa@example.com",
+    "emailHistory": [],
+    "phoneNumber": null,
+    "phoneNumberHistory": [],
+    "recoveryEmail": null,
+    "recoveryPhoneNumber": null,
+    "federatedIdentities": [],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [],
+    "compliance": {
+      "ageVerification": {
+        "status": "unverified",
+        "verifiedAt": null,
+        "method": null,
+        "provider": null,
+        "assuranceLevel": "none",
+        "minAgeMet": null
+      },
+      "kyc": {
+        "status": "unverified",
+        "reviewedBy": null,
+        "reviewedAt": null
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": false,
+        "issuer": null,
+        "digits": 6,
+        "enrolledAt": null,
+        "secret": null
+      },
+      "backupCodes": {
+        "enabled": false,
+        "remainingCodes": 0,
+        "generatedAt": null,
+        "codes": []
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": true,
+          "address": "2fa@example.com",
+          "isVerified": true,
+          "enrolledAt": "2025-01-01T00:00:00Z"
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": true,
+        "keyNames": [
+          "YubiKey 5 NFC"
+        ],
+        "enrolledAt": "2025-01-01T00:00:00Z"
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": true,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": "2025-01-01T00:00:00Z",
+      "lastLoginAt": "2025-01-03T14:20:00Z",
+      "lastPasswordChangeAt": "2025-01-01T00:00:00Z"
+    },
+    "status": "active",
+    "createdAt": "2025-01-01T00:00:00Z",
+    "lastModifiedAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "c93bc49a26766d9b59bc2e65",
+    "userName": "StandardUser",
+    "userNameHistory": [],
+    "email": "standard@example.com",
+    "emailHistory": [],
+    "phoneNumber": null,
+    "phoneNumberHistory": [],
+    "recoveryEmail": null,
+    "recoveryPhoneNumber": null,
+    "federatedIdentities": [],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [],
+    "compliance": {
+      "ageVerification": {
+        "status": "unverified",
+        "verifiedAt": null,
+        "method": null,
+        "provider": null,
+        "assuranceLevel": "none",
+        "minAgeMet": null
+      },
+      "kyc": {
+        "status": "unverified",
+        "reviewedBy": null,
+        "reviewedAt": null
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": false,
+        "issuer": null,
+        "digits": 6,
+        "enrolledAt": null,
+        "secret": null
+      },
+      "backupCodes": {
+        "enabled": false,
+        "remainingCodes": 0,
+        "generatedAt": null,
+        "codes": []
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": false,
+          "address": null,
+          "isVerified": false,
+          "enrolledAt": null
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": false,
+        "keyNames": [],
+        "enrolledAt": null
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": true,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": "2025-01-03T00:00:00Z",
+      "lastLoginAt": null,
+      "lastPasswordChangeAt": "2025-01-03T00:00:00Z"
+    },
+    "status": "active",
+    "createdAt": "2025-01-03T00:00:00Z",
+    "lastModifiedAt": "2025-01-03T00:00:00Z"
+  },
+  {
+    "id": "c0d1e2f3a4b5c6d7e8f9a0b1",
+    "userName": "AdminUser",
+    "userNameHistory": [],
+    "email": "admin@example.com",
+    "emailHistory": [],
+    "phoneNumber": null,
+    "phoneNumberHistory": [],
+    "recoveryEmail": null,
+    "recoveryPhoneNumber": null,
+    "federatedIdentities": [],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [],
+    "compliance": {
+      "ageVerification": {
+        "status": "verified",
+        "verifiedAt": "2025-01-02T00:00:00Z",
+        "method": "credit_card",
+        "provider": "stripe_identity",
+        "assuranceLevel": "medium",
+        "minAgeMet": 18
+      },
+      "kyc": {
+        "status": "unverified",
+        "reviewedBy": null,
+        "reviewedAt": null
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": true,
+        "issuer": "Holistic Clinic",
+        "digits": 6,
+        "enrolledAt": "2025-01-02T00:00:00Z",
+        "secret": "MOCK_BASE32_SECRET_ADMIN"
+      },
+      "backupCodes": {
+        "enabled": true,
+        "remainingCodes": 10,
+        "generatedAt": "2025-01-02T00:00:00Z",
+        "codes": [
+          "$argon2id$v=19$m=65536,t=3,p=4$salt$hash_code_1",
+          "$argon2id$v=19$m=65536,t=3,p=4$salt$hash_code_2"
+        ]
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": false,
+          "address": null,
+          "isVerified": false,
+          "enrolledAt": null
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": false,
+        "keyNames": [],
+        "enrolledAt": null
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": true,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": "2025-01-02T00:00:00Z",
+      "lastLoginAt": null,
+      "lastPasswordChangeAt": "2025-01-02T00:00:00Z"
+    },
+    "status": "active",
+    "createdAt": "2025-01-02T00:00:00Z",
+    "lastModifiedAt": "2025-01-02T00:00:00Z"
+  },
+  {
+    "id": "9876543210fedcba98765432",
+    "userName": "NewMember",
+    "userNameHistory": [],
+    "email": "member@beta.inc",
+    "emailHistory": [],
+    "phoneNumber": null,
+    "phoneNumberHistory": [],
+    "recoveryEmail": null,
+    "recoveryPhoneNumber": null,
+    "federatedIdentities": [],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [],
+    "compliance": {
+      "ageVerification": {
+        "status": "pending",
+        "verifiedAt": null,
+        "method": null,
+        "provider": null,
+        "assuranceLevel": "none",
+        "minAgeMet": null
+      },
+      "kyc": {
+        "status": "unverified",
+        "reviewedBy": null,
+        "reviewedAt": null
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": false,
+        "issuer": null,
+        "digits": 6,
+        "enrolledAt": null,
+        "secret": null
+      },
+      "backupCodes": {
+        "enabled": false,
+        "remainingCodes": 0,
+        "generatedAt": null,
+        "codes": []
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": false,
+          "address": null,
+          "isVerified": false,
+          "enrolledAt": null
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": false,
+        "keyNames": [],
+        "enrolledAt": null
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": false,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": null,
+      "lastLoginAt": null,
+      "lastPasswordChangeAt": "2025-01-04T00:00:00Z"
+    },
+    "status": "pending",
+    "createdAt": "2025-01-04T00:00:00Z",
+    "lastModifiedAt": "2025-01-04T00:00:00Z"
+  },
+  {
+    "id": "044dedcfffefa5956a0c5226",
+    "userName": "SteveLewis",
+    "userNameHistory": [],
+    "email": "me@steve-lewis.uk",
+    "phoneNumber": "+447000000000",
+    "phoneNumberHistory": [],
+    "emailHistory": [],
+    "recoveryEmail": "steve.recovery@gmail.com",
+    "recoveryPhoneNumber": "+447000000001",
+    "federatedIdentities": [
+      {
+        "provider": "github",
+        "providerId": "8888888",
+        "email": "me@steve-lewis.uk",
+        "linkedAt": "2025-11-27T00:21:49.609Z"
+      },
+      {
+        "provider": "linkedin",
+        "providerId": "linkedin_123",
+        "email": "me@steve-lewis.uk",
+        "linkedAt": "2025-12-01T00:00:00Z"
+      }
+    ],
+    "passwordHash": "argon2id$v=19$m=65536,t=3,p=4$salt$hash_placeholder",
+    "passwordHistory": [],
+    "compliance": {
+      "ageVerification": {
+        "status": "verified",
+        "verifiedAt": "2025-11-27T00:00:00Z",
+        "method": "open_banking",
+        "provider": "plaid",
+        "assuranceLevel": "high",
+        "minAgeMet": 18
+      },
+      "kyc": {
+        "status": "verified",
+        "reviewedBy": "manual",
+        "reviewedAt": "2025-11-28T00:00:00Z"
+      },
+      "gdpr": {
+        "consentVersion": "v2.1",
+        "dataExportRequests": [],
+        "deletionRequests": []
+      }
+    },
+    "mfa": {
+      "totp": {
+        "enabled": false,
+        "issuer": null,
+        "digits": 6,
+        "enrolledAt": null,
+        "secret": null
+      },
+      "backupCodes": {
+        "enabled": false,
+        "remainingCodes": 0,
+        "generatedAt": null,
+        "codes": []
+      },
+      "pushNotification": {
+        "enabled": false,
+        "provider": null,
+        "enrolledAt": null
+      },
+      "otp": {
+        "email": {
+          "enabled": false,
+          "address": null,
+          "isVerified": false,
+          "enrolledAt": null
+        },
+        "sms": {
+          "enabled": false,
+          "phoneNumber": null,
+          "isVerified": false,
+          "enrolledAt": null
+        }
+      },
+      "securityKey": {
+        "enabled": false,
+        "keyNames": [],
+        "enrolledAt": null
+      },
+      "biometrics": {
+        "iris": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "face": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        },
+        "finger": {
+          "enabled": false,
+          "provider": null,
+          "enrolledAt": null
+        }
+      },
+      "phoneCall": {
+        "enabled": false,
+        "phoneNumber": null,
+        "enrolledAt": null
+      }
+    },
+    "security": {
+      "isVerified": true,
+      "failedLoginAttempts": 0,
+      "lockoutExpiresAt": null,
+      "termsAcceptedAt": "2025-11-27T00:21:49.609Z",
+      "lastLoginAt": null,
+      "lastPasswordChangeAt": "2025-11-27T00:21:49.609Z"
+    },
+    "status": "active",
+    "createdAt": "2025-11-27T00:21:49.609Z",
+    "lastModifiedAt": "2025-11-27T00:21:49.609Z"
+  }
+]
+}
+
+
+
+
+
+
+
+[]

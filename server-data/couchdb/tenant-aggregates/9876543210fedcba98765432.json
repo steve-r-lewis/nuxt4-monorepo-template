@@ -1,0 +1,39 @@
+{
+  "id": "9876543210fedcba98765432",
+  "ownerId": "9876543210fedcba98765432",
+  "parentId": null,
+  "tenantType": "personal",
+  "displayName": "New Member Personal Scope",
+  "description": "Personal workspace for New Member",
+  "settings": {
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "locale": "en-GB"
+  },
+  "themeId": "",
+  "provisioning": {
+    "strategy": "self",
+    "subscription": {
+      "planId": "tier_free",
+      "status": "active",
+      "billingPeriodStart": "2025-01-01T00:00:00Z",
+      "billingPeriodEnd": null
+    },
+    "quotas": {
+      "maxTenants": 1,
+      "usedTenants": 1, 
+      "maxStorageGB": 1,
+      "usedStorageGB": 0
+    }
+  },
+  "membersList": [
+    {
+      "userId": "9876543210fedcba98765432",
+      "status": "active",
+      "joinedAt": "2025-01-04T00:00:00Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

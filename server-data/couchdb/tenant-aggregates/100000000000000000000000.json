@@ -1,0 +1,37 @@
+{
+  "id": "100000000000000000000000",
+  "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+  "parentId": "5f47a3b1d91a6c2588d4e9f1",
+  "tenantType": "organisation",
+  "displayName": "Westray Sailing Association",
+  "description": "The official organisation for WSA.",
+  "settings": {
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "locale": "en-GB",
+    "publicAccess": true,
+    "allowGuestOrders": false
+  },
+  "themeId": "dJKnu457dh387dgasdjgysaH",
+  "provisioning": {
+    "strategy": "inherit_owner",
+    "usageWeight": 1
+  },
+  "membersList": [
+    {
+      "userId": "5f47a3b1d91a6c2588d4e9f1",
+      "status": "active",
+      "joinedAt": "2025-01-01T00:00:00Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    },
+    {
+      "userId": "044dedcfffefa5956a0c5226",
+      "status": "active",
+      "joinedAt": "2025-01-05T00:00:00Z",
+      "roles": ["member", "editor"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

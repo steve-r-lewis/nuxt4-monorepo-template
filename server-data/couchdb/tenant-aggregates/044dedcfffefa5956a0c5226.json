@@ -1,0 +1,39 @@
+{
+  "id": "044dedcfffefa5956a0c5226",
+  "ownerId": "044dedcfffefa5956a0c5226",
+  "parentId": null,
+  "tenantType": "personal",
+  "displayName": "Steve Lewis Personal Scope",
+  "description": "Personal workspace for Steve Lewis",
+  "settings": {
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "locale": "en-GB"
+  },
+  "themeId": "",
+  "provisioning": {
+    "strategy": "self",
+    "subscription": {
+      "planId": "tier_developer",
+      "status": "active",
+      "billingPeriodStart": "2025-01-01T00:00:00Z",
+      "billingPeriodEnd": "2025-02-01T00:00:00Z"
+    },
+    "quotas": {
+      "maxTenants": 5,
+      "usedTenants": 1,
+      "maxStorageGB": 50,
+      "usedStorageGB": 2
+    }
+  },
+  "membersList": [
+    {
+      "userId": "044dedcfffefa5956a0c5226",
+      "status": "active",
+      "joinedAt": "2025-11-27T00:21:49.609Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

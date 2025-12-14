@@ -1,0 +1,31 @@
+{
+  "id": "bbbbbbbbbbbbbbbbbbbbbbbb",
+  "ownerId": "9876543210fedcba98765432",
+  "parentId": "aaaaaaaaaaaaaaaaaaaaaaaa",
+  "tenantType": "shop",
+  "displayName": "Acme Corp Shop",
+  "description": "The retail front for Acme Corp.",
+  "settings": {
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "locale": "en-US",
+    "shopType": "retail",
+    "paymentGateway": "stripe_connect",
+    "inventorySync": true
+  },
+  "themeId": "dJKnu457dh387dgasdjgysaH",
+  "provisioning": {
+    "strategy": "inherit_parent",
+    "usageWeight": 1
+  },
+  "membersList": [
+    {
+      "userId": "9876543210fedcba98765432",
+      "status": "active",
+      "joinedAt": "2025-01-01T00:00:00Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

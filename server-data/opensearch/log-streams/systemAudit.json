@@ -1,0 +1,58 @@
+[
+  {
+    "id": "log_1001",
+    "timestamp": "2025-01-09T12:00:01Z",
+    "actorId": "5f47a3b1d91a6c2588d4e9f1",
+    "actorIp": "192.168.1.1",
+    "action": "auth.login.success",
+    "resourceId": "5f47a3b1d91a6c2588d4e9f1",
+    "resourceType": "user_account",
+    "context": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+      "method": "password_mfa"
+    },
+    "riskLevel": "low"
+  },
+  {
+    "id": "log_1002",
+    "timestamp": "2025-01-09T12:05:00Z",
+    "actorId": "5f47a3b1d91a6c2588d4e9f1",
+    "actorIp": "192.168.1.1",
+    "action": "profile.update",
+    "resourceId": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+    "resourceType": "user_profile",
+    "changes": {
+      "field": "bio",
+      "oldValue": "Admin",
+      "newValue": "The root administrator of the web application platform."
+    },
+    "riskLevel": "medium"
+  },
+  {
+    "id": "log_1003",
+    "timestamp": "2025-01-08T15:30:00Z",
+    "actorId": "c93bc49a26766d9b59bc2e65",
+    "actorIp": "10.0.0.50",
+    "action": "social.block",
+    "resourceId": "5f47a3b1d91a6c2588d4e9f1",
+    "resourceType": "user_profile",
+    "context": {
+      "reason": "spam"
+    },
+    "riskLevel": "low"
+  },
+  {
+    "id": "log_1004",
+    "timestamp": "2025-01-02T09:00:00Z",
+    "actorId": "9876543210fedcba98765432",
+    "actorIp": "172.16.0.1",
+    "action": "tenant.create",
+    "resourceId": "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "resourceType": "tenant",
+    "context": {
+      "tenantType": "company",
+      "plan": "tier_business_pro"
+    },
+    "riskLevel": "high"
+  }
+]

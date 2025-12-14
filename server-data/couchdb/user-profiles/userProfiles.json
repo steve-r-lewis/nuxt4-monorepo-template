@@ -1,0 +1,548 @@
+{
+  "metadataEntity": {
+    "description": "Data schema represented in JSON format to provide structure mock data for the userAccount records set.  N.B. metadataEntity and metadataContent are ommited from the production data for this data domain.",
+    "developmentTargetFile": "~/server-data/couchdb/identity/userAccounts.json",
+    "productionPlatform": "PostgreSQL",
+    "schemaVersion": "2.0.0",
+    "createdAt": "2025-12-14T12:00:00Z",
+	"revisionHistory": [
+      {
+        "schemaVersion": "2.0.0",
+        "updatedAt": "2025-12-14T12:00:00Z",
+        "revisionNote": "Updated to optimise for production and to ensure compliant security."
+	  },
+      {
+        "schemaVersion": "",
+        "updatedAt": "2025-12-10T12:00:00Z",
+        "revisionNote": "Created the initial user records structure."
+	  }
+	]
+  },
+  "metadataContent": {
+    "dataDomain": "userAccount",
+    "recordCount": 0,
+    "notes": "Strict Security Data. Never expose 'records' directly to client without transformation."
+  },
+  "records": [
+  {
+    "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+    "userId": "5f47a3b1d91a6c2588d4e9f1",
+    "displayName": "System Owner",
+    "slug": "system-owner",
+    "avatar": "lucide:shield-alert",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=SO",
+    "bio": "The root administrator of the web application platform.",
+    "metadata": {
+      "version": 4,
+      "profileScore": 100,
+      "isTrending": false
+    },
+    "metrics": {
+      "followersCount": 1250,
+      "followingCount": 40,
+      "connectionsCount": 500,
+      "postsCount": 120,
+      "reputationScore": 99
+    },
+    "availability": {
+      "status": "dnd",
+      "message": "System Maintenance",
+      "lastActive": "2025-01-09T12:00:00Z"
+    },
+    "socialLinks": {
+      "website": "https://platform.com",
+      "github": "https://github.com/platform-owner"
+    },
+    "details": {
+      "personal": {
+        "dob": "1980-01-01",
+        "gender": "prefer_not_to_say",
+        "pronouns": "they/them",
+        "relationshipStatus": "married"
+      },
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "timezone": "Europe/London"
+      },
+      "professional": {
+        "education": [
+          {
+            "institution": "University of Tech",
+            "degree": "MSc Computer Science",
+            "year": 2005
+          }
+        ],
+        "skills": [
+		  "System Architecture",
+		  "Security",
+		  "DevOps"
+		],
+        "workHistory": [
+          {
+            "company": "Tech Corp",
+            "position": "CTO",
+            "years": "2010-Present"
+          }
+        ]
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "dark",
+      "locale": "en-GB",
+      "notifications": {
+        "email": { "marketing": false, "security": true, "updates": true },
+        "push": { "mentions": true, "messages": true }
+      },
+      "lastActiveTenantId": "5f47a3b1d91a6c2588d4e9f1"
+    },
+    "onboarding": {
+      "tourCompleted": true,
+      "hasCreatedFirstTenant": true,
+      "dismissedBanners": []
+    },
+    "privacy": {
+      "globalVisibility": "private",
+      "sections": {
+        "profilePhoto": "public",
+        "bio": "public",
+        "socialLinks": "public",
+        "skills": "public",
+        "personalDetails": "private",
+        "location": "connections",
+        "professional": "public"
+      },
+      "allowedCircles": ["family", "executives"],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "functional": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "marketing": { "accepted": false, "acceptedAt": null }
+      }
+    }
+  },
+  {
+    "id": "8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e",
+    "userId": "8a1b2c3d4e5f678901234567",
+    "displayName": "Secure Admin",
+    "slug": "secure-admin",
+    "avatar": "lucide:lock",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=SA",
+    "bio": "Administrator with high security clearance.",
+    "metadata": {
+      "version": 2,
+      "profileScore": 80,
+      "isTrending": false
+    },
+    "metrics": {
+      "followersCount": 10,
+      "followingCount": 5,
+      "connectionsCount": 20,
+      "postsCount": 0,
+      "reputationScore": 85
+    },
+    "availability": {
+      "status": "online",
+      "message": "",
+      "lastActive": "2025-01-09T10:00:00Z"
+    },
+    "socialLinks": {},
+    "details": {
+      "personal": {
+        "dob": "1985-05-15",
+        "gender": "female",
+        "pronouns": "she/her",
+        "relationshipStatus": "single"
+      },
+      "location": {
+        "city": "New York",
+        "country": "USA",
+        "timezone": "America/New_York"
+      },
+      "professional": {
+        "education": [],
+        "skills": [
+		  "Compliance",
+		  "Auditing"
+		],
+        "workHistory": []
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "light",
+      "locale": "en-US",
+      "notifications": {
+        "email": { "marketing": false, "security": true, "updates": false },
+        "push": { "mentions": false, "messages": true }
+      },
+      "lastActiveTenantId": "8a1b2c3d4e5f678901234567"
+    },
+    "onboarding": {
+      "tourCompleted": true,
+      "hasCreatedFirstTenant": true,
+      "dismissedBanners": ["intro_offer"]
+    },
+    "privacy": {
+      "globalVisibility": "private",
+      "sections": {
+        "profilePhoto": "connections",
+        "bio": "connections",
+        "socialLinks": "private",
+        "skills": "connections",
+        "personalDetails": "private",
+        "location": "private",
+        "professional": "private"
+      },
+      "allowedCircles": [],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "functional": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "marketing": { "accepted": false, "acceptedAt": null }
+      }
+    }
+  },
+  {
+    "id": "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f",
+    "userId": "c0d1e2f3a4b5c6d7e8f9a0b1",
+    "displayName": "General Admin",
+    "slug": "general-admin",
+    "avatar": "lucide:user-cog",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=GA",
+    "bio": "General administrator for daily operations.",
+    "metadata": {
+      "version": 1,
+      "profileScore": 50,
+      "isTrending": false
+    },
+    "metrics": {
+      "followersCount": 0,
+      "followingCount": 0,
+      "connectionsCount": 0,
+      "postsCount": 0,
+      "reputationScore": 50
+    },
+    "availability": {
+      "status": "away",
+      "message": "Lunch",
+      "lastActive": "2025-01-09T11:30:00Z"
+    },
+    "socialLinks": {},
+    "details": {
+      "personal": {
+        "dob": null,
+        "gender": null,
+        "pronouns": null,
+        "relationshipStatus": null
+      },
+      "location": {
+        "city": "London",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "professional": {
+        "education": [],
+        "skills": [
+		  "Administration",
+          "HR"
+		],
+        "workHistory": []
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "system",
+      "locale": "en-GB",
+      "notifications": {
+        "email": { "marketing": true, "security": true, "updates": true },
+        "push": { "mentions": true, "messages": true }
+      },
+      "lastActiveTenantId": "c0d1e2f3a4b5c6d7e8f9a0b1"
+    },
+    "onboarding": {
+      "tourCompleted": true,
+      "hasCreatedFirstTenant": false,
+      "dismissedBanners": []
+    },
+    "privacy": {
+      "globalVisibility": "public",
+      "sections": {
+        "profilePhoto": "public",
+        "bio": "public",
+        "socialLinks": "public",
+        "skills": "public",
+        "personalDetails": "private",
+        "location": "public",
+        "professional": "public"
+      },
+      "allowedCircles": [],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "functional": { "accepted": false, "acceptedAt": null },
+        "marketing": { "accepted": false, "acceptedAt": null }
+      }
+    }
+  },
+  {
+    "id": "3d4e5f6a-7b8c-9d0e-1f2a-3b4c5d6e7f8a",
+    "userId": "044dedcfffefa5956a0c5226",
+    "displayName": "Steve Lewis",
+    "slug": "steve-lewis",
+    "avatar": "lucide:user",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=SL",
+    "bio": "Full Stack Developer",
+    "metadata": {
+      "version": 10,
+      "profileScore": 95,
+      "isTrending": true
+    },
+    "metrics": {
+      "followersCount": 500,
+      "followingCount": 150,
+      "connectionsCount": 200,
+      "postsCount": 50,
+      "reputationScore": 92
+    },
+    "availability": {
+      "status": "online",
+      "message": "Building Nuxt 4 apps",
+      "lastActive": "2025-01-09T12:05:00Z"
+    },
+    "socialLinks": {
+      "github": "https://github.com/stevelewis",
+      "linkedin": "https://linkedin.com/in/stevelewis"
+    },
+    "details": {
+      "personal": {
+        "dob": "1990-11-27",
+        "gender": "male",
+        "pronouns": "he/him",
+        "relationshipStatus": "married"
+      },
+      "location": {
+        "city": "Cardiff",
+        "country": "Wales",
+        "timezone": "Europe/London"
+      },
+      "professional": {
+        "education": [
+          {
+            "institution": "Self Taught",
+            "degree": "Full Stack Mastery",
+            "year": 2010
+          }
+        ],
+		"skills": [
+		  "Vue.js",
+		  "Nuxt",
+		  "TailwindCSS",
+		  "Node.js",
+		  "Architecture"
+		],
+        "workHistory": [
+          {
+            "company": "Freelance",
+            "position": "Senior Developer",
+            "years": "2015-Present"
+          }
+        ]
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "dark",
+      "locale": "en-GB",
+      "notifications": {
+        "email": { "marketing": true, "security": true, "updates": true },
+        "push": { "mentions": true, "messages": true }
+      },
+      "lastActiveTenantId": "044dedcfffefa5956a0c5226"
+    },
+    "onboarding": {
+      "tourCompleted": true,
+      "hasCreatedFirstTenant": true,
+      "dismissedBanners": []
+    },
+    "privacy": {
+      "globalVisibility": "public",
+      "sections": {
+        "profilePhoto": "public",
+        "bio": "public",
+        "socialLinks": "public",
+        "skills": "public",
+        "personalDetails": "connections",
+        "location": "public",
+        "professional": "public"
+      },
+      "allowedCircles": ["friends"],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "functional": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "marketing": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" }
+      }
+    }
+  },
+  {
+    "id": "a0b1c2d3-e4f5-6a7b-8c9d-0e1f2a3b4c5d",
+    "userId": "9876543210fedcba98765432",
+    "displayName": "New Member",
+    "slug": "new-member",
+    "avatar": "lucide:user",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=NM",
+    "bio": "A standard user account.",
+    "metadata": {
+      "version": 1,
+      "profileScore": 10,
+      "isTrending": false
+    },
+    "metrics": {
+      "followersCount": 0,
+      "followingCount": 1,
+      "connectionsCount": 0,
+      "postsCount": 0,
+      "reputationScore": 10
+    },
+    "availability": {
+      "status": "offline",
+      "message": "",
+      "lastActive": "2025-01-08T18:00:00Z"
+    },
+    "socialLinks": {},
+    "details": {
+      "personal": {
+        "dob": null,
+        "gender": null,
+        "pronouns": null,
+        "relationshipStatus": null
+      },
+      "location": {
+        "city": "Los Angeles",
+        "country": "USA",
+        "timezone": "America/Los_Angeles"
+      },
+      "professional": {
+        "education": [],
+		"skills": [],
+        "workHistory": []
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "light",
+      "locale": "en-US",
+      "notifications": {
+        "email": { "marketing": false, "security": true, "updates": false },
+        "push": { "mentions": false, "messages": false }
+      },
+      "lastActiveTenantId": "aaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "onboarding": {
+      "tourCompleted": false,
+      "hasCreatedFirstTenant": false,
+      "dismissedBanners": []
+    },
+    "privacy": {
+      "globalVisibility": "public",
+      "sections": {
+        "profilePhoto": "public",
+        "bio": "public",
+        "socialLinks": "public",
+        "skills": "public",
+        "personalDetails": "private",
+        "location": "public",
+        "professional": "public"
+      },
+      "allowedCircles": [],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": false, "acceptedAt": null },
+        "functional": { "accepted": false, "acceptedAt": null },
+        "marketing": { "accepted": false, "acceptedAt": null }
+      }
+    }
+  },
+  {
+    "id": "b1c2d3e4-f56a-7b8c-9d0e-1f2a3b4c5d6e",
+    "userId": "c93bc49a26766d9b59bc2e65",
+    "displayName": "Standard User",
+    "slug": "standard-user",
+    "avatar": "lucide:smile",
+    "profilePhotoURL": "https://placehold.co/200x200/EFEFEF/AAAAAA?text=SU",
+    "bio": "Just browsing.",
+    "metadata": {
+      "version": 1,
+      "profileScore": 15,
+      "isTrending": false
+    },
+    "metrics": {
+      "followersCount": 0,
+      "followingCount": 0,
+      "connectionsCount": 0,
+      "postsCount": 0,
+      "reputationScore": 15
+    },
+    "availability": {
+      "status": "offline",
+      "message": "",
+      "lastActive": "2025-01-05T09:00:00Z"
+    },
+    "socialLinks": {},
+    "details": {
+      "personal": {
+        "dob": null,
+        "gender": null,
+        "pronouns": null,
+        "relationshipStatus": null
+      },
+      "location": {
+        "city": "Manchester",
+        "country": "UK",
+        "timezone": "Europe/London"
+      },
+      "professional": {
+        "education": [],
+		"skills": [],
+        "workHistory": []
+      }
+    },
+    "preferences": {
+      "selectedThemeId": "dJKnu457dh387dgasdjgysaH",
+      "themeMode": "light",
+      "locale": "en-GB",
+      "notifications": {
+        "email": { "marketing": true, "security": true, "updates": true },
+        "push": { "mentions": true, "messages": true }
+      },
+      "lastActiveTenantId": "c93bc49a26766d9b59bc2e65"
+    },
+    "onboarding": {
+      "tourCompleted": true,
+      "hasCreatedFirstTenant": false,
+      "dismissedBanners": []
+    },
+    "privacy": {
+      "globalVisibility": "public",
+      "sections": {
+        "profilePhoto": "public",
+        "bio": "public",
+        "socialLinks": "public",
+        "skills": "public",
+        "personalDetails": "private",
+        "location": "public",
+        "professional": "public"
+      },
+      "allowedCircles": [],
+      "cookieConsents": {
+        "policyVersion": "1.0",
+        "necessary": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "functional": { "accepted": true, "acceptedAt": "2025-01-01T09:00:00Z" },
+        "marketing": { "accepted": false, "acceptedAt": null }
+      }
+    }
+  }
+]
+}

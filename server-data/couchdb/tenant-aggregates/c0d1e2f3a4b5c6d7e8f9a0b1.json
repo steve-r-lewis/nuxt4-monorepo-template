@@ -1,0 +1,39 @@
+{
+  "id": "c0d1e2f3a4b5c6d7e8f9a0b1",
+  "ownerId": "c0d1e2f3a4b5c6d7e8f9a0b1",
+  "parentId": null,
+  "tenantType": "personal",
+  "displayName": "General Admin Personal Scope",
+  "description": "Personal workspace for General Admin",
+  "settings": {
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "locale": "en-GB"
+  },
+  "themeId": "",
+  "provisioning": {
+    "strategy": "self",
+    "subscription": {
+      "planId": "tier_staff",
+      "status": "active",
+      "billingPeriodStart": "2025-01-01T00:00:00Z",
+      "billingPeriodEnd": "2025-12-31T23:59:59Z"
+    },
+    "quotas": {
+      "maxTenants": 0,
+      "usedTenants": 0,
+      "maxStorageGB": 5,
+      "usedStorageGB": 0.5
+    }
+  },
+  "membersList": [
+    {
+      "userId": "c0d1e2f3a4b5c6d7e8f9a0b1",
+      "status": "active",
+      "joinedAt": "2025-01-02T00:00:00Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

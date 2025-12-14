@@ -1,0 +1,758 @@
+{
+  "id": "7f2d8a1b5e39c064d8f2a4e7",
+  "name": "Autumn",
+  "currentVersion": "1.1.0",
+  "createdAt": "2025-12-11T10:30:00Z",
+  "description": "The Autumn theme, converted from theme-default.css.",
+  "authorId": "5f47a3b1d91a6c2588d4e9f1",
+  "accessState": "public",
+  "publishState": "published",
+  "revisionHistory": [
+    {
+	  "version": "1.0.0",
+	  "versionDate": "2025-10-18T01:00:00.000Z",
+	  "versionNote": "Created the first version of this theme.",
+	  "updatedBy": "5f47a3b1d91a6c2588d4e9f1"
+	},
+    {
+	  "version": "1.1.0",
+	  "versionDate": "2025-11-12T01:00:00.000Z",
+	  "versionNote": "Some update to this theme.",
+	  "updatedBy": "5f47a3b1d91a6c2588d4e9f1"
+	}
+  ],
+  "colors": {
+    "light": {
+      "fill-base": {
+        "default": "#ffffff",
+        "hover": "#f5f5f5",
+        "active": "#e5e5e5",
+        "selected": "#e5e5e5",
+        "visited": "#ffffff",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-primary": {
+        "default": "#94b99d",
+        "hover": "#83a78d",
+        "active": "#6b9075",
+        "selected": "#6b9075",
+        "visited": "#94b99d",
+        "disabled": "#e5e5e5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-secondary": {
+        "default": "#caa7d9",
+        "hover": "#b996c6",
+        "active": "#a883b3",
+        "selected": "#a883b3",
+        "visited": "#caa7d9",
+        "disabled": "#e5e5e5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-tertiary": {
+        "default": "#e5e5e5",
+        "hover": "#d4d4d4",
+        "active": "#a3a3a3",
+        "selected": "#a3a3a3",
+        "visited": "#e5e5e5",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-accent": {
+        "default": "#a5c6ad",
+        "hover": "#94b99d",
+        "active": "#83a78d",
+        "selected": "#83a78d",
+        "visited": "#a5c6ad",
+        "disabled": "#e5e5e5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-muted": {
+        "default": "#e5e5e5",
+        "hover": "#d4d4d4",
+        "active": "#a3a3a3",
+        "selected": "#a3a3a3",
+        "visited": "#e5e5e5",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-floor": {
+        "default": "#f5f5f5",
+        "hover": "#f5f5f5",
+        "active": "#f5f5f5",
+        "selected": "#f5f5f5",
+        "visited": "#f5f5f5",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-input": {
+        "default": "#fafafa",
+        "hover": "#ffffff",
+        "active": "#fafafa",
+        "selected": "#fafafa",
+        "visited": "#fafafa",
+        "disabled": "#e5e5e5",
+        "shadow": "#000000"
+      },
+      "fill-link": {
+        "default": "#94b99d",
+        "hover": "#83a78d",
+        "active": "#6b9075",
+        "selected": "#6b9075",
+        "visited": "#94b99d",
+        "disabled": "#e5e5e5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-success": {
+        "default": "#dcfce7",
+        "hover": "#bbf7d0",
+        "active": "#86efac",
+        "selected": "#86efac",
+        "visited": "#dcfce7",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-info": {
+        "default": "#dbeafe",
+        "hover": "#bfdbfe",
+        "active": "#93c5fd",
+        "selected": "#93c5fd",
+        "visited": "#dbeafe",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-warning": {
+        "default": "#fef9c3",
+        "hover": "#fef08a",
+        "active": "#fde047",
+        "selected": "#fde047",
+        "visited": "#fef9c3",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-error": {
+        "default": "#fee2e2",
+        "hover": "#fecaca",
+        "active": "#fca5a5",
+        "selected": "#fca5a5",
+        "visited": "#fee2e2",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "fill-notification": {
+        "default": "#ede9fe",
+        "hover": "#ddd6fe",
+        "active": "#c4b5fd",
+        "selected": "#c4b5fd",
+        "visited": "#ede9fe",
+        "disabled": "#f5f5f5",
+        "shadow": "#a3a3a3"
+      },
+      "pen-base": {
+        "default": "#262626",
+        "hover": "#000000",
+        "active": "#000000",
+        "selected": "#000000",
+        "visited": "#262626",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-primary": {
+        "default": "#405546",
+        "hover": "#2c3a30",
+        "active": "#1a201c",
+        "selected": "#1a201c",
+        "visited": "#405546",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-secondary": {
+        "default": "#704a77",
+        "hover": "#59395f",
+        "active": "#422946",
+        "selected": "#422946",
+        "visited": "#704a77",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-tertiary": {
+        "default": "#737373",
+        "hover": "#525252",
+        "active": "#262626",
+        "selected": "#262626",
+        "visited": "#737373",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-accent": {
+        "default": "#587460",
+        "hover": "#405546",
+        "active": "#2c3a30",
+        "selected": "#2c3a30",
+        "visited": "#587460",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-muted": {
+        "default": "#737373",
+        "hover": "#525252",
+        "active": "#262626",
+        "selected": "#262626",
+        "visited": "#737373",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-floor": {
+        "default": "#525252",
+        "hover": "#262626",
+        "active": "#000000",
+        "selected": "#000000",
+        "visited": "#525252",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-input": {
+        "default": "#262626",
+        "hover": "#000000",
+        "active": "#000000",
+        "selected": "#000000",
+        "visited": "#262626",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-link": {
+        "default": "#405546",
+        "hover": "#2c3a30",
+        "active": "#262626",
+        "selected": "#262626",
+        "visited": "#405546",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-success": {
+        "default": "#166534",
+        "hover": "#14532d",
+        "active": "#052e16",
+        "selected": "#052e16",
+        "visited": "#166534",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-info": {
+        "default": "#1e40af",
+        "hover": "#1e3a8a",
+        "active": "#172554",
+        "selected": "#172554",
+        "visited": "#1e40af",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-warning": {
+        "default": "#854d0e",
+        "hover": "#713f12",
+        "active": "#422006",
+        "selected": "#422006",
+        "visited": "#854d0e",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-error": {
+        "default": "#991b1b",
+        "hover": "#7f1d1d",
+        "active": "#450a0a",
+        "selected": "#450a0a",
+        "visited": "#991b1b",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "pen-notification": {
+        "default": "#581c87",
+        "hover": "#4c1d95",
+        "active": "#3b0764",
+        "selected": "#3b0764",
+        "visited": "#581c87",
+        "disabled": "#a3a3a3",
+        "shadow": "#a3a3a3"
+      },
+      "edge-base": {
+        "default": "#d4d4d4",
+        "hover": "#94b99d",
+        "active": "#6b9075",
+        "selected": "#6b9075",
+        "visited": "#d4d4d4",
+        "disabled": "#e5e5e5"
+      },
+      "edge-primary": {
+        "default": "#83a78d",
+        "hover": "#6b9075",
+        "active": "#587460",
+        "selected": "#587460",
+        "visited": "#83a78d",
+        "disabled": "#e5e5e5"
+      },
+      "edge-secondary": {
+        "default": "#b996c6",
+        "hover": "#a883b3",
+        "active": "#9770a1",
+        "selected": "#9770a1",
+        "visited": "#b996c6",
+        "disabled": "#e5e5e5"
+      },
+      "edge-tertiary": {
+        "default": "#d4d4d4",
+        "hover": "#a3a3a3",
+        "active": "#737373",
+        "selected": "#737373",
+        "visited": "#d4d4d4",
+        "disabled": "#e5e5e5"
+      },
+      "edge-accent": {
+        "default": "#94b99d",
+        "hover": "#83a78d",
+        "active": "#6b9075",
+        "selected": "#6b9075",
+        "visited": "#94b99d",
+        "disabled": "#e5e5e5"
+      },
+      "edge-muted": {
+        "default": "#d4d4d4",
+        "hover": "#a3a3a3",
+        "active": "#737373",
+        "selected": "#737373",
+        "visited": "#d4d4d4",
+        "disabled": "#e5e5e5"
+      },
+      "edge-floor": {
+        "default": "#e5e5e5",
+        "hover": "#d4d4d4",
+        "active": "#a3a3a3",
+        "selected": "#a3a3a3",
+        "visited": "#e5e5e5",
+        "disabled": "#f5f5f5"
+      },
+      "edge-input": {
+        "default": "#d4d4d4",
+        "hover": "#94b99d",
+        "active": "#6b9075",
+        "selected": "#6b9075",
+        "visited": "#d4d4d4",
+        "disabled": "#e5e5e5"
+      },
+      "edge-link": {
+        "default": "#83a78d",
+        "hover": "#6b9075",
+        "active": "#587460",
+        "selected": "#587460",
+        "visited": "#83a78d",
+        "disabled": "#e5e5e5"
+      },
+      "edge-success": {
+        "default": "#86efac",
+        "hover": "#4ade80",
+        "active": "#22c55e",
+        "selected": "#22c55e",
+        "visited": "#86efac",
+        "disabled": "#e5e5e5"
+      },
+      "edge-info": {
+        "default": "#93c5fd",
+        "hover": "#60a5fa",
+        "active": "#3b82f6",
+        "selected": "#3b82f6",
+        "visited": "#93c5fd",
+        "disabled": "#e5e5e5"
+      },
+      "edge-warning": {
+        "default": "#fde047",
+        "hover": "#facc15",
+        "active": "#eab308",
+        "selected": "#eab308",
+        "visited": "#fde047",
+        "disabled": "#e5e5e5"
+      },
+      "edge-error": {
+        "default": "#fca5a5",
+        "hover": "#f87171",
+        "active": "#ef4444",
+        "selected": "#ef4444",
+        "visited": "#fca5a5",
+        "disabled": "#e5e5e5"
+      },
+      "edge-notification": {
+        "default": "#c4b5fd",
+        "hover": "#a78bfa",
+        "active": "#8b5cf6",
+        "selected": "#8b5cf6",
+        "visited": "#c4b5fd",
+        "disabled": "#e5e5e5"
+      }
+    },
+    "dark": {
+      "fill-base": {
+        "default": "#171717",
+        "hover": "#262626",
+        "active": "#404040",
+        "selected": "#404040",
+        "visited": "#171717",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-primary": {
+        "default": "#94b99d",
+        "hover": "#a5c6ad",
+        "active": "#b6d3bd",
+        "selected": "#b6d3bd",
+        "visited": "#94b99d",
+        "disabled": "#404040",
+        "shadow": "#000000"
+      },
+      "fill-secondary": {
+        "default": "#caa7d9",
+        "hover": "#d2b8e0",
+        "active": "#dbc9e7",
+        "selected": "#dbc9e7",
+        "visited": "#caa7d9",
+        "disabled": "#404040",
+        "shadow": "#000000"
+      },
+      "fill-tertiary": {
+        "default": "#404040",
+        "hover": "#525252",
+        "active": "#737373",
+        "selected": "#737373",
+        "visited": "#404040",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-accent": {
+        "default": "#a5c6ad",
+        "hover": "#b6d3bd",
+        "active": "#c7dfce",
+        "selected": "#c7dfce",
+        "visited": "#a5c6ad",
+        "disabled": "#404040",
+        "shadow": "#000000"
+      },
+      "fill-muted": {
+        "default": "#404040",
+        "hover": "#525252",
+        "active": "#737373",
+        "selected": "#737373",
+        "visited": "#404040",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-floor": {
+        "default": "#0a0a0a",
+        "hover": "#0a0a0a",
+        "active": "#0a0a0a",
+        "selected": "#0a0a0a",
+        "visited": "#0a0a0a",
+        "disabled": "#0a0a0a",
+        "shadow": "#000000"
+      },
+      "fill-input": {
+        "default": "#262626",
+        "hover": "#404040",
+        "active": "#262626",
+        "selected": "#262626",
+        "visited": "#262626",
+        "disabled": "#404040",
+        "shadow": "#000000"
+      },
+      "fill-link": {
+        "default": "#94b99d",
+        "hover": "#a5c6ad",
+        "active": "#b6d3bd",
+        "selected": "#b6d3bd",
+        "visited": "#94b99d",
+        "disabled": "#404040",
+        "shadow": "#000000"
+      },
+      "fill-success": {
+        "default": "#14532d",
+        "hover": "#166534",
+        "active": "#15803d",
+        "selected": "#15803d",
+        "visited": "#14532d",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-info": {
+        "default": "#1e3a8a",
+        "hover": "#1e40af",
+        "active": "#1d4ed8",
+        "selected": "#1d4ed8",
+        "visited": "#1e3a8a",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-warning": {
+        "default": "#78350f",
+        "hover": "#854d0e",
+        "active": "#a16207",
+        "selected": "#a16207",
+        "visited": "#78350f",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-error": {
+        "default": "#7f1d1d",
+        "hover": "#991b1b",
+        "active": "#b91c1c",
+        "selected": "#b91c1c",
+        "visited": "#7f1d1d",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "fill-notification": {
+        "default": "#4a044e",
+        "hover": "#581c87",
+        "active": "#6b21a8",
+        "selected": "#6b21a8",
+        "visited": "#4a044e",
+        "disabled": "#262626",
+        "shadow": "#000000"
+      },
+      "pen-base": {
+        "default": "#f5f5f5",
+        "hover": "#ffffff",
+        "active": "#ffffff",
+        "selected": "#ffffff",
+        "visited": "#f5f5f5",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-primary": {
+        "default": "#a5c6ad",
+        "hover": "#b6d3bd",
+        "active": "#c7dfce",
+        "selected": "#c7dfce",
+        "visited": "#a5c6ad",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-secondary": {
+        "default": "#d2b8e0",
+        "hover": "#dbc9e7",
+        "active": "#e8dbf1",
+        "selected": "#e8dbf1",
+        "visited": "#d2b8e0",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-tertiary": {
+        "default": "#a3a3a3",
+        "hover": "#d4d4d4",
+        "active": "#f5f5f5",
+        "selected": "#f5f5f5",
+        "visited": "#a3a3a3",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-accent": {
+        "default": "#b6d3bd",
+        "hover": "#c7dfce",
+        "active": "#daebde",
+        "selected": "#daebde",
+        "visited": "#b6d3bd",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-muted": {
+        "default": "#737373",
+        "hover": "#a3a3a3",
+        "active": "#d4d4d4",
+        "selected": "#d4d4d4",
+        "visited": "#737373",
+        "disabled": "#525252",
+        "shadow": "#000000"
+      },
+      "pen-floor": {
+        "default": "#a3a3a3",
+        "hover": "#d4d4d4",
+        "active": "#f5f5f5",
+        "selected": "#f5f5f5",
+        "visited": "#a3a3a3",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-input": {
+        "default": "#f5f5f5",
+        "hover": "#ffffff",
+        "active": "#ffffff",
+        "selected": "#ffffff",
+        "visited": "#f5f5f5",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-link": {
+        "default": "#a5c6ad",
+        "hover": "#b6d3bd",
+        "active": "#f5f5f5",
+        "selected": "#f5f5f5",
+        "visited": "#a5c6ad",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-success": {
+        "default": "#bbf7d0",
+        "hover": "#dcfce7",
+        "active": "#f0fdf4",
+        "selected": "#f0fdf4",
+        "visited": "#bbf7d0",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-info": {
+        "default": "#bfdbfe",
+        "hover": "#dbeafe",
+        "active": "#eff6ff",
+        "selected": "#eff6ff",
+        "visited": "#bfdbfe",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-warning": {
+        "default": "#fef08a",
+        "hover": "#fef9c3",
+        "active": "#fefce8",
+        "selected": "#fefce8",
+        "visited": "#fef08a",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-error": {
+        "default": "#fecaca",
+        "hover": "#fee2e2",
+        "active": "#fef2f2",
+        "selected": "#fef2f2",
+        "visited": "#fecaca",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "pen-notification": {
+        "default": "#ddd6fe",
+        "hover": "#ede9fe",
+        "active": "#f5f3ff",
+        "selected": "#f5f3ff",
+        "visited": "#ddd6fe",
+        "disabled": "#737373",
+        "shadow": "#000000"
+      },
+      "edge-base": {
+        "default": "#525252",
+        "hover": "#94b99d",
+        "active": "#a5c6ad",
+        "selected": "#a5c6ad",
+        "visited": "#525252",
+        "disabled": "#404040"
+      },
+      "edge-primary": {
+        "default": "#83a78d",
+        "hover": "#94b99d",
+        "active": "#a5c6ad",
+        "selected": "#a5c6ad",
+        "visited": "#83a78d",
+        "disabled": "#525252"
+      },
+      "edge-secondary": {
+        "default": "#b996c6",
+        "hover": "#caa7d9",
+        "active": "#d2b8e0",
+        "selected": "#d2b8e0",
+        "visited": "#b996c6",
+        "disabled": "#525252"
+      },
+      "edge-tertiary": {
+        "default": "#525252",
+        "hover": "#737373",
+        "active": "#a3a3a3",
+        "selected": "#a3a3a3",
+        "visited": "#525252",
+        "disabled": "#404040"
+      },
+      "edge-accent": {
+        "default": "#94b99d",
+        "hover": "#a5c6ad",
+        "active": "#b6d3bd",
+        "selected": "#b6d3bd",
+        "visited": "#94b99d",
+        "disabled": "#525252"
+      },
+      "edge-muted": {
+        "default": "#525252",
+        "hover": "#737373",
+        "active": "#a3a3a3",
+        "selected": "#a3a3a3",
+        "visited": "#525252",
+        "disabled": "#404040"
+      },
+      "edge-floor": {
+        "default": "#404040",
+        "hover": "#525252",
+        "active": "#737373",
+        "selected": "#737373",
+        "visited": "#404040",
+        "disabled": "#262626"
+      },
+      "edge-input": {
+        "default": "#525252",
+        "hover": "#94b99d",
+        "active": "#a5c6ad",
+        "selected": "#a5c6ad",
+        "visited": "#525252",
+        "disabled": "#404040"
+      },
+      "edge-link": {
+        "default": "#94b99d",
+        "hover": "#a5c6ad",
+        "active": "#b6d3bd",
+        "selected": "#b6d3bd",
+        "visited": "#94b99d",
+        "disabled": "#525252"
+      },
+      "edge-success": {
+        "default": "#22c55e",
+        "hover": "#4ade80",
+        "active": "#86efac",
+        "selected": "#86efac",
+        "visited": "#22c55e",
+        "disabled": "#525252"
+      },
+      "edge-info": {
+        "default": "#3b82f6",
+        "hover": "#60a5fa",
+        "active": "#93c5fd",
+        "selected": "#93c5fd",
+        "visited": "#3b82f6",
+        "disabled": "#525252"
+      },
+      "edge-warning": {
+        "default": "#eab308",
+        "hover": "#facc15",
+        "active": "#fde047",
+        "selected": "#fde047",
+        "visited": "#eab308",
+        "disabled": "#525252"
+      },
+      "edge-error": {
+        "default": "#ef4444",
+        "hover": "#f87171",
+        "active": "#fca5a5",
+        "selected": "#fca5a5",
+        "visited": "#ef4444",
+        "disabled": "#525252"
+      },
+      "edge-notification": {
+        "default": "#8b5cf6",
+        "hover": "#a78bfa",
+        "active": "#c4b5fd",
+        "selected": "#c4b5fd",
+        "visited": "#8b5cf6",
+        "disabled": "#525252"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "5f47a3b1d91a6c2588d4e9f1",
+  "ownerId": "5f47a3b1d91a6c2588d4e9f1",
+  "parentId": null,
+  "tenantType": "personal",
+  "displayName": "System Owner Personal Scope",
+  "description": "Personal workspace for System Owner",
+  "settings": {
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "locale": "en-GB"
+  },
+  "themeId": "",
+  "provisioning": {
+    "strategy": "self",
+    "subscription": {
+      "planId": "tier_enterprise_unlimited",
+      "status": "active",
+      "billingPeriodStart": "2025-01-01T00:00:00Z",
+      "billingPeriodEnd": "2099-12-31T23:59:59Z"
+    },
+    "quotas": {
+      "maxTenants": -1,
+      "usedTenants": 5,
+      "maxStorageGB": -1,
+      "usedStorageGB": 1024
+    }
+  },
+  "membersList": [
+    {
+      "userId": "5f47a3b1d91a6c2588d4e9f1",
+      "status": "active",
+      "joinedAt": "2025-01-01T00:00:00Z",
+      "roles": ["owner"],
+      "permissionsOverride": []
+    }
+  ],
+  "invitedList": []
+}

@@ -1,0 +1,552 @@
+{
+  "metadataEntity": {
+    "description": "Data schema represented in JSON format to provide structure mock data for the main web application owning organisation",
+    "developmentTargetFile": "~/server-data/couchdb/system-config/appConfig.json",
+    "productionPlatform": "CouchDB",
+    "schemaVersion": ".0.0",
+    "createdAt": "2025-12-14T12:00:00Z",
+	"revisionHistory": [
+      {
+        "schemaVersion": "2.0.0",
+        "updatedAt": "2025-12-14T12:00:00Z",
+        "revisionNote": "Updated to optimise for production and to ensure compliant security."
+	  },
+      {
+        "schemaVersion": "1.0.0",
+        "updatedAt": "2025-12-10T12:00:00Z",
+        "revisionNote": "Created the initial application configuration records structure."
+	  }
+	]
+  },
+  "metadataContent": {
+    "dataDomain": "userAccount",
+    "recordCount": 0,
+    "notes": "Strict Security Data. Never expose 'records' directly to client without transformation."
+  },
+  "system": {
+    "name": "Holistic Therapy Clinic",
+	"defaultCountry": "Scotland",
+    "countryCode": "+44",
+    "phone": "01234 123456",
+    "email": "admin@holistictherapyclinic.co.uk",
+    "url": "https://holistictherapyclinic.co.uk",
+    "environment": "production",
+    "maintenanceMode": false,
+    "maintenanceMessage": "We are performing scheduled upgrades.",
+    "version": "2.4.0",
+	"business": {
+      "startDate": "2025-06-21T12:00:00Z",
+      "type": "Sole Trader",
+      "Proprietor": {
+        "firstName": "Susan":
+        "middleNames": "Therase":
+        "lastName": "Chinnery":
+        "gender": "Female":
+        "title": "Ms":
+        "niNumber": "":
+        "nhsNumber": "":
+        "dateOfBirth": "1960-05-26T12:00:00Z":
+	  },
+      "regsiteredAddress": {
+        "houseName": "",
+        "locality": "",
+        "area": "",
+        "disctrict": "",
+        "town": "",
+        "county": "",
+        "country": "",
+        "countryCode": "",
+        "postcode": "KW17 2DD",
+      },
+      "financials": {
+        "currencyCode": "GBP",
+        "currencyCode": "GBP",
+        "bankDetails": {
+          "": ""
+		},
+        "": ""
+      },
+      "": {
+        "": "",
+      },
+      "": {
+        "": "",
+      },
+      "": {
+        "": "",
+      },
+	},
+  },
+  "features": {
+    "publicRegistration": true,
+    "socialLogin": true,
+    "betaFeatures": [
+      "ai_assistant",
+      "dark_mode_v2"
+    ]
+  },
+  "limits": {
+    "maxUploadSizeMB": 10,
+    "defaultSessionTimeoutMinutes": 60,
+    "rateLimitPerMinute": 1000
+  },
+  "legalNotices": [
+    {
+      "title": "Terms and Conditions",
+      "linkTo": "/legal/tac",
+      "version": "1.1.0",
+      "authorBy": "Steve",
+      "verifiedBy": "Susan",
+      "verifiedAt": null,
+      "publishedState": "pending",
+      "publishedAt": null,
+      "publishingHistory": [
+        {
+          "version": "1.0.0",
+          "authorBy": "Steve",
+          "verifiedBy": "Susan",
+          "verifiedAt": "2025-01-01T00:00:00Z",
+          "publishedState": "published",
+          "publishedAt": "2025-01-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Privacy Policy",
+      "linkTo": "/legal/privacy",
+      "version": "1.1.0",
+      "authorBy": "Steve",
+      "verifiedBy": "Susan",
+      "verifiedAt": null,
+      "publishedState": "pending",
+      "publishedAt": null,
+      "publishingHistory": [
+        {
+          "version": "1.0.0",
+          "authorBy": "Steve",
+          "verifiedBy": "Susan",
+          "verifiedAt": "2025-01-01T00:00:00Z",
+          "publishedState": "published",
+          "publishedAt": "2025-01-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Cookies Policy",
+      "linkTo": "/legal/cookies",
+      "version": "1.1.0",
+      "authorBy": "Steve",
+      "verifiedBy": "Susan",
+      "verifiedAt": null,
+      "publishedState": "pending",
+      "publishedAt": null,
+      "publishingHistory": [
+        {
+          "version": "1.0.0",
+          "authorBy": "Steve",
+          "verifiedBy": "Susan",
+          "verifiedAt": "2025-01-01T00:00:00Z",
+          "publishedState": "published",
+          "publishedAt": "2025-01-01T00:00:00Z"
+        }
+      ]
+    }
+  ],
+  "identityManagement": {
+    "federation": {
+      "providers": [
+        {
+          "id": "microsoft-entra-id",
+          "aliases": ["microsoft", "microsoft-entra"],
+          "displayName": "Microsoft Entra ID",
+          "protocol": "OIDC",
+          "enabled": true,
+          "icon": "i-logos-microsoft-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_MICROSOFT_ENTRA",
+            "clientSecretEnv": "CLIENT_SECRET_MICROSOFT_ENTRA",
+            "discoveryUrl": "https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration",
+            "scopes": ["openid", "profile", "email"],
+            "redirectUri": "${APP_BASE_URL}/auth/callback/microsoft",
+            "logoutUri": "${APP_BASE_URL}/logout"
+          },
+          "attributesMapping": {
+            "email": "email",
+            "name": "name",
+            "firstName": "given_name",
+            "lastName": "family_name",
+            "groups": "groups"
+          },
+          "security": {"pkce": true, "idTokenSigningAlg": "RS256"},
+          "metadata": {"vendor": "Microsoft", "category": "Enterprise IAM"},
+          "tags": ["OIDC", "SSO", "enterprise"]
+        },
+        {
+          "id": "adfs",
+          "aliases": ["adfs", "active-directory-fs"],
+          "displayName": "Active Directory Federation Services (AD FS)",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-microsoft-adfs-icon",
+          "config": {
+            "entityId": "${ADFS_ENTITY_ID}",
+            "entryPoint": "${ADFS_ENTRY_POINT}",
+            "certSecretRef": "secrets/adfs-signing-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/adfs"
+          },
+          "attributesMapping": {
+            "email": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress",
+            "name": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name",
+            "groups": "http://schemas.microsoft.com/ws/2008/06/identity/claims/groups"
+          },
+          "metadata": {"vendor": "Microsoft", "category": "Enterprise IAM"},
+          "tags": ["SAML", "enterprise", "on-prem"]
+        },
+        {
+          "id": "okta",
+          "displayName": "Okta",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-okta-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_OKTA",
+            "clientSecretEnv": "CLIENT_SECRET_OKTA",
+            "discoveryUrl": "https://your-okta-domain.okta.com/.well-known/openid-configuration",
+            "scopes": ["openid", "profile", "email"],
+            "redirectUri": "${APP_BASE_URL}/auth/callback/okta"
+          },
+          "attributesMapping": {"email": "email", "name": "name", "firstName": "given_name", "lastName": "family_name"},
+          "metadata": {"vendor": "Okta", "category": "Enterprise IAM"},
+          "tags": ["OIDC", "SSO", "enterprise"]
+        },
+        {
+          "id": "auth0",
+          "displayName": "Auth0",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-auth0-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_AUTH0",
+            "clientSecretEnv": "CLIENT_SECRET_AUTH0",
+            "discoveryUrl": "https://YOUR-TENANT.auth0.com/.well-known/openid-configuration",
+            "scopes": ["openid", "profile", "email"],
+            "redirectUri": "${APP_BASE_URL}/auth/callback/auth0"
+          },
+          "attributesMapping": {"email": "email", "name": "name", "firstName": "given_name", "lastName": "family_name"},
+          "metadata": {"vendor": "Auth0 (Okta)", "category": "Developer IAM"},
+          "tags": ["OIDC", "SSO", "developer"]
+        },
+        {
+          "id": "google",
+          "aliases": ["google", "google-identity"],
+          "displayName": "Google Workspace",
+          "protocol": "OIDC",
+          "enabled": true,
+          "icon": "i-logos-google-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_GOOGLE",
+            "clientSecretEnv": "CLIENT_SECRET_GOOGLE",
+            "discoveryUrl": "https://accounts.google.com/.well-known/openid-configuration",
+            "scopes": ["openid", "profile", "email"],
+            "redirectUri": "${APP_BASE_URL}/auth/callback/google"
+          },
+          "attributesMapping": {"email": "email", "name": "name", "firstName": "given_name", "lastName": "family_name"},
+          "metadata": {"vendor": "Google", "category": "Consumer IAM"},
+          "tags": ["OIDC", "SSO", "consumer"]
+        },
+        {
+          "id": "ping-identity",
+          "displayName": "Ping Identity",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-ping-icon",
+          "config": {
+            "entityId": "${PING_ENTITY_ID}",
+            "entryPoint": "${PING_ENTRY_POINT}",
+            "certSecretRef": "secrets/ping-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/ping"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "metadata": {"vendor": "Ping Identity", "category": "Enterprise IAM"},
+          "tags": ["SAML", "enterprise"]
+        },
+        {
+          "id": "ibm-security",
+          "displayName": "IBM Security Verify",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-ibm-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_IBM",
+            "clientSecretEnv": "CLIENT_SECRET_IBM",
+            "discoveryUrl": "https://verify.ibm.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/ibm"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "metadata": {"vendor": "IBM", "category": "Enterprise IAM"},
+          "tags": ["OIDC", "enterprise"]
+        },
+        {
+          "id": "cisco-duo",
+          "displayName": "Cisco Duo",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-cisco-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_CISCO_DUO",
+            "clientSecretEnv": "CLIENT_SECRET_CISCO_DUO",
+            "discoveryUrl": "https://api.duosecurity.com/oauth/v1/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/cisco-duo"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "MFA"]
+        },
+        {
+          "id": "facebook",
+          "displayName": "Facebook",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-facebook-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_FACEBOOK",
+            "clientSecretEnv": "CLIENT_SECRET_FACEBOOK",
+            "authUrl": "https://www.facebook.com/v12.0/dialog/oauth",
+            "tokenUrl": "https://graph.facebook.com/v12.0/oauth/access_token",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/facebook"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "consumer"]
+        },
+        {
+          "id": "apple",
+          "displayName": "Sign in with Apple",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-apple-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_APPLE",
+            "teamIdEnv": "APPLE_TEAM_ID",
+            "keyIdEnv": "APPLE_KEY_ID",
+            "privateKeySecretRef": "secrets/apple-private-key",
+            "discoveryUrl": "https://appleid.apple.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/apple"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "consumer"]
+        },
+        {
+          "id": "linkedin",
+          "displayName": "LinkedIn",
+          "protocol": "OIDC",
+          "enabled": true,
+          "icon": "i-logos-linkedin-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_LINKEDIN",
+            "clientSecretEnv": "CLIENT_SECRET_LINKEDIN",
+            "authUrl": "https://www.linkedin.com/oauth/v2/authorization",
+            "tokenUrl": "https://www.linkedin.com/oauth/v2/accessToken",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/linkedin"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC"]
+        },
+        {
+          "id": "gitlab",
+          "displayName": "GitLab",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-gitlab-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_GITLAB",
+            "clientSecretEnv": "CLIENT_SECRET_GITLAB",
+            "discoveryUrl": "https://gitlab.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/gitlab"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC"]
+        },
+        {
+          "id": "github",
+          "displayName": "GitHub",
+          "protocol": "OIDC",
+          "enabled": true,
+          "icon": "i-logos-github-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_GITHUB",
+            "clientSecretEnv": "CLIENT_SECRET_GITHUB",
+            "authUrl": "https://github.com/login/oauth/authorize",
+            "tokenUrl": "https://github.com/login/oauth/access_token",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/github"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC"]
+        },
+        {
+          "id": "onelogin",
+          "displayName": "OneLogin",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-onelogin-icon",
+          "config": {
+            "entityId": "${ONELOGIN_ENTITY_ID}",
+            "entryPoint": "${ONELOGIN_ENTRY_POINT}",
+            "certSecretRef": "secrets/onelogin-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/onelogin"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["SAML"]
+        },
+        {
+          "id": "oracle-idcs",
+          "displayName": "Oracle Identity Cloud",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-oracle-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_ORACLE_IDCS",
+            "clientSecretEnv": "CLIENT_SECRET_ORACLE_IDCS",
+            "discoveryUrl": "https://idcs.example.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/oracle-idcs"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "enterprise"]
+        },
+        {
+          "id": "frontegg",
+          "displayName": "Frontegg",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-frontegg-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_FRONTEGG",
+            "clientSecretEnv": "CLIENT_SECRET_FRONTEGG",
+            "discoveryUrl": "https://api.frontegg.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/frontegg"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "developer"]
+        },
+        {
+          "id": "ssojet",
+          "displayName": "SSOJet",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-ssojet-icon",
+          "config": {
+            "entityId": "${SSOJET_ENTITY_ID}",
+            "entryPoint": "${SSOJET_ENTRY_POINT}",
+            "certSecretRef": "secrets/ssojet-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/ssojet"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["SAML"]
+        },
+        {
+          "id": "workos",
+          "displayName": "WorkOS",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-workos-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_WORKOS",
+            "clientSecretEnv": "CLIENT_SECRET_WORKOS",
+            "discoveryUrl": "https://api.workos.com/sso/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/workos"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "enterprise", "developer"]
+        },
+        {
+          "id": "secureauth",
+          "displayName": "SecureAuth",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-secureauth-icon",
+          "config": {
+            "entityId": "${SECUREAUTH_ENTITY_ID}",
+            "entryPoint": "${SECUREAUTH_ENTRY_POINT}",
+            "certSecretRef": "secrets/secureauth-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/secureauth"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["SAML"]
+        },
+        {
+          "id": "fusionauth",
+          "displayName": "FusionAuth",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-fusionauth-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_FUSIONAUTH",
+            "clientSecretEnv": "CLIENT_SECRET_FUSIONAUTH",
+            "discoveryUrl": "https://login.example.com/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/fusionauth"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "developer"]
+        },
+        {
+          "id": "keycloak",
+          "displayName": "Keycloak",
+          "protocol": "OIDC",
+          "enabled": false,
+          "icon": "i-logos-keycloak-icon",
+          "config": {
+            "clientIdEnv": "CLIENT_ID_KEYCLOAK",
+            "clientSecretEnv": "CLIENT_SECRET_KEYCLOAK",
+            "realm": "master",
+            "discoveryUrl": "https://keycloak.example.com/realms/master/.well-known/openid-configuration",
+            "redirectUri": "${APP_BASE_URL}/auth/callback/keycloak"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["OIDC", "open-source"]
+        },
+        {
+          "id": "jumpcloud",
+          "displayName": "JumpCloud",
+          "protocol": "SAML",
+          "enabled": false,
+          "icon": "i-logos-jumpcloud-icon",
+          "config": {
+            "entityId": "${JUMPCLOUD_ENTITY_ID}",
+            "entryPoint": "${JUMPCLOUD_ENTRY_POINT}",
+            "certSecretRef": "secrets/jumpcloud-cert",
+            "assertionConsumerServiceUrl": "${APP_BASE_URL}/auth/callback/jumpcloud"
+          },
+          "attributesMapping": {"email": "email", "name": "name"},
+          "tags": ["SAML", "directory-as-a-service"]
+        }
+      ]
+    }
+  },
+  "navigationWidgets": {
+    "accountSideMenu": {
+      "dashboardHome": {
+        "menuItemLabel": "Dashboard",
+        "menuItemLinkTo": "/account",
+        "menuItemIcon": "lucide:home"
+      },
+      "themeManager": {
+        "menuItemLabel": "Theme Manager",
+        "menuItemLinkTo": "/account/themes",
+        "menuItemIcon": "lucide:palette"
+      },
+      "userManager": {
+        "menuItemLabel": "Users",
+        "menuItemLinkTo": "/account/users",
+        "menuItemIcon": "lucide:users"
+      },
+      "accessManager": {
+        "menuItemLabel": "Permissions",
+        "menuItemLinkTo": "/account/permissions",
+        "menuItemIcon": "lucide:shield"
+      },
+      "userSettings": {
+        "menuItemLabel": "Settings",
+        "menuItemLinkTo": "/account/settings",
+        "menuItemIcon": "lucide:settings"
+      }
+    }
+  }
+}

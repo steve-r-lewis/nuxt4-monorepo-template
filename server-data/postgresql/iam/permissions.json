@@ -1,0 +1,81 @@
+[
+  {
+    "domain": "billing",
+    "description": "Subscription and Finance",
+    "permissions": [
+      { "id": "billing:view", "name": "View Invoices", "risk": "low" },
+      { "id": "billing:manage", "name": "Manage Payment Methods", "risk": "critical" }
+    ]
+  },
+  {
+    "domain": "content",
+    "description": "CMS and Product Data",
+    "permissions": [
+      { "id": "content:create", "name": "Create Content", "risk": "low" },
+      { "id": "content:read", "name": "Read Private Content", "risk": "low" },
+      { "id": "content:update", "name": "Edit Content", "risk": "low" },
+      { "id": "content:delete", "name": "Delete Content", "risk": "medium" },
+      { "id": "content:publish", "name": "Publish to Live", "risk": "high" }
+    ]
+  },
+  {
+    "domain": "membership",
+    "description": "User management within tenants",
+    "permissions": [
+      { "id": "member:invite", "name": "Invite Users", "risk": "medium" },
+      { "id": "member:list", "name": "List Members", "risk": "low" },
+      { "id": "member:update_role", "name": "Change Roles", "risk": "high" },
+      { "id": "member:remove", "name": "Remove Member", "risk": "high" }
+    ]
+  },
+  {
+    "domain": "system",
+    "description": "Global platform settings",
+    "permissions": [
+      { "id": "system:root", "name": "Superuser Access", "risk": "critical" }
+    ]
+  },
+  {
+    "domain": "tenancy",
+    "description": "Workspace management",
+    "permissions": [
+      { "id": "tenant:create", "name": "Create New Tenant", "risk": "high" },
+      { "id": "tenant:read", "name": "View Tenant Details", "risk": "low" },
+      { "id": "tenant:update", "name": "Update Settings", "risk": "medium" },
+      { "id": "tenant:delete", "name": "Delete Tenant", "risk": "critical" },
+      { "id": "tenant:transfer", "name": "Transfer Ownership", "risk": "critical" }
+    ]
+  },
+  {
+    "domain": "themes",
+    "description": "Theme management",
+    "permissions": [
+      { "id": "theme:create", "name": "Create New Theme", "risk": "high" },
+      { "id": "theme:read", "name": "Read Owned or Public Themes", "risk": "low" },
+      { "id": "theme:read_shared", "name": "Read Shared Themes", "risk": "low" },
+      { "id": "theme:list", "name": "List Owned and Public Themes", "risk": "low" },
+      { "id": "theme:list_shared", "name": "List Shared Themes", "risk": "low" },
+      { "id": "theme:update", "name": "Update Owned Themes", "risk": "medium" },
+      { "id": "theme:update_shared", "name": "Update Shared Themes (if allowed)", "risk": "medium" },
+      { "id": "theme:delete", "name": "Delete Owned Themes", "risk": "critical" },
+      { "id": "theme:publish", "name": "Publish Owned Themes", "risk": "critical" },
+      { "id": "theme:share", "name": "Share a Theme", "risk": "critical" },
+      { "id": "theme:transfer", "name": "Transfer Theme Ownership", "risk": "critical" }
+    ]
+  },
+  {
+    "domain": "logs",
+    "description": "System and Tenant Audit/Activity Logs",
+    "permissions": [
+      { "id": "system:error_log", "name": "View System Error Logs", "risk": "medium" },
+      { "id": "system:login_log", "name": "View System Login Logs", "risk": "medium" },
+      { "id": "system:publish_log", "name": "View System Publish Logs", "risk": "medium" },
+      { "id": "system:audit_log", "name": "View System Audit Logs", "risk": "medium" },
+      { "id": "tenant:error_log", "name": "View Tenant Error Logs", "risk": "medium" },
+      { "id": "tenant:login_log", "name": "View Tenant Login Logs", "risk": "medium" },
+      { "id": "tenant:publish_log", "name": "View Tenant Publish Logs", "risk": "medium" },
+      { "id": "tenant:audit_log", "name": "View Tenant Audit Logs", "risk": "medium" },
+      { "id": "tenant:usage_log", "name": "View Tenant Usage Logs", "risk": "medium" }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rel_001",
+    "sourceUserId": "5f47a3b1d91a6c2588d4e9f1",
+    "targetUserId": "044dedcfffefa5956a0c5226",
+    "type": "connection",
+    "status": "accepted",
+    "contextId": "global",
+    "createdAt": "2025-01-05T10:00:00Z"
+  },
+  {
+    "id": "rel_002",
+    "sourceUserId": "044dedcfffefa5956a0c5226",
+    "targetUserId": "5f47a3b1d91a6c2588d4e9f1",
+    "type": "connection",
+    "status": "accepted",
+    "contextId": "global",
+    "createdAt": "2025-01-05T10:05:00Z"
+  },
+  {
+    "id": "rel_003",
+    "sourceUserId": "9876543210fedcba98765432",
+    "targetUserId": "5f47a3b1d91a6c2588d4e9f1",
+    "type": "follower",
+    "status": "active",
+    "contextId": "global",
+    "createdAt": "2025-01-06T12:00:00Z"
+  },
+  {
+    "id": "rel_004",
+    "sourceUserId": "8a1b2c3d4e5f678901234567",
+    "targetUserId": "5f47a3b1d91a6c2588d4e9f1",
+    "type": "colleague",
+    "status": "active",
+    "contextId": "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "createdAt": "2025-01-02T09:00:00Z"
+  },
+  {
+    "id": "rel_005",
+    "sourceUserId": "c93bc49a26766d9b59bc2e65",
+    "targetUserId": "5f47a3b1d91a6c2588d4e9f1",
+    "type": "block",
+    "status": "active",
+    "contextId": "global",
+    "createdAt": "2025-01-08T15:30:00Z"
+  }
+]

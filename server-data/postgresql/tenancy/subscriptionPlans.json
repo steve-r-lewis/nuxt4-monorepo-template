@@ -1,0 +1,99 @@
+[
+  {
+    "id": "tier_free",
+    "name": "Community Free",
+    "description": "For individuals just getting started.",
+    "price": {
+      "currency": "GBP",
+      "amount": 0,
+      "interval": "month"
+    },
+    "quotas": {
+      "tenants": 1,
+      "storageGB": 1,
+      "membersPerTenant": 5
+    },
+    "features": []
+  },
+  {
+    "id": "tier_developer",
+    "name": "Developer Pro",
+    "description": "For builders and contributors.",
+    "price": {
+      "currency": "GBP",
+      "amount": 9.99,
+      "interval": "month"
+    },
+    "quotas": {
+      "tenants": 5,
+      "storageGB": 50,
+      "membersPerTenant": 10
+    },
+    "features": [
+      "api_access",
+      "theme_editor",
+      "webhooks"
+    ]
+  },
+  {
+    "id": "tier_business_pro",
+    "name": "Business Professional",
+    "description": "For growing companies.",
+    "price": {
+      "currency": "GBP",
+      "amount": 49.99,
+      "interval": "month"
+    },
+    "quotas": {
+      "tenants": 10,
+      "storageGB": 100,
+      "membersPerTenant": 100
+    },
+    "features": [
+      "company_manager",
+      "priority_support",
+      "analytics_advanced",
+      "remove_branding"
+    ]
+  },
+  {
+    "id": "tier_enterprise_unlimited",
+    "name": "Enterprise Unlimited",
+    "description": "For platform owners and large scale operations.",
+    "price": {
+      "currency": "GBP",
+      "amount": 0,
+      "interval": "year"
+    },
+    "quotas": {
+      "tenants": -1,
+      "storageGB": -1,
+      "membersPerTenant": -1
+    },
+    "features": [
+      "system_admin",
+      "audit_logs_full",
+      "white_labeling",
+      "sso_enforced",
+      "sla_99_9"
+    ]
+  },
+  {
+    "id": "tier_staff",
+    "name": "Internal Staff",
+    "description": "Employee access tier.",
+    "price": {
+      "currency": "GBP",
+      "amount": 0,
+      "interval": "month"
+    },
+    "quotas": {
+      "tenants": 0,
+      "storageGB": 5,
+      "membersPerTenant": 0
+    },
+    "features": [
+      "internal_dashboard"
+    ]
+  }
+]
